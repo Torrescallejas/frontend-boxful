@@ -1,0 +1,19 @@
+Frontend: 
+Desarrollar las vistas que se encuentran en el archivo de Figma. 
+● Las primeras 2 vistas están relacionadas al registro e inicio de sesión de un usuario para 
+poder hacer uso de la vista de crear envíos e historial. Hay un apartado para imagen en 
+estas vistas, la cual queda a criterio del aplicante. 
+● La tercera y cuarta vista permiten una entrada sencilla de datos para crear una orden, 
+incluyendo información del cliente final y un listado de paquetes que se pueden editar 
+dinámicamente. 
+● La quinta vista es un historial que muestra las órdenes en orden descendente. 
+Opcionalmente permite descargar un archivo .csv con información de envíos.
+
+Criterios a considerar: 
+● Buenas prácticas 
+● Escalabilidad de código 
+● Eficiencia 
+● Documentación clara y precisa
+
+Tecnologías sugeridas: 
+Frontend: NextJS / Ant design  
