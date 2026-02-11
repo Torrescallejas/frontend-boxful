@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Form, Input, InputNumber, Button, Card, List, message, Modal } from 'antd';
@@ -17,10 +17,11 @@ export default function CrearEnvioPaso2Page() {
   const [successModalOpen, setSuccessModalOpen] = useState(false);
   const [form] = Form.useForm();
 
-  if (!step1) {
-    router.replace('/crear-envio');
-    return null;
-  }
+  useEffect(() => {
+    if (!step1) router.replace('/crear-envio');
+  }, [step1, router]);
+
+  if (!step1) return null;
 
   const onAddProduct = (values: { largo: number; alto: number; ancho: number; peso: number; contenido?: string }) => {
     addPackage({
